@@ -1,275 +1,238 @@
+
+
 # SQL Interview Mastery
 
-### SQL | Oracle | Snowflake | dbt | Data Engineering | AI Data Agents | MCP
+<p align="center">
+  <strong>SQL Interview Preparation | LeetCode Solutions | Database Technologies | Data Engineering</strong>
+</p>
 
-![SQL](https://img.shields.io/badge/SQL-Database-blue)
-![Oracle](https://img.shields.io/badge/Oracle-Database-red)
-![Snowflake](https://img.shields.io/badge/Snowflake-Cloud_Data-29B5E8)
-![dbt](https://img.shields.io/badge/dbt-Analytics-orange)
-![Python](https://img.shields.io/badge/Python-Data_Engineering-yellow)
-![AI](https://img.shields.io/badge/AI-Data_Agents-purple)
-![MCP](https://img.shields.io/badge/MCP-Protocol-green)
-![GitHub](https://img.shields.io/badge/GitHub-Portfolio-black)
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-Interview%20Preparation-blue" />
+  <img src="https://img.shields.io/badge/Oracle-SQL-red" />
+  <img src="https://img.shields.io/badge/Snowflake-Coming%20Soon-29B5E8" />
+  <img src="https://img.shields.io/badge/dbt-Coming%20Soon-orange" />
+  <img src="https://img.shields.io/badge/LeetCode-Active-yellow" />
+</p>
 
+## About This Repository
 
-A practical technical repository covering SQL problem-solving, database concepts,
-advanced SQL techniques, LeetCode solutions, Oracle Database, Snowflake,
-dbt, cloud data warehousing and AI-powered data engineering.
+Welcome to **SQL Interview Mastery**.
 
-This repository documents practical SQL solutions, technical experiments,
-real-world data engineering scenarios and modern database architecture concepts.
+This repository is a growing technical knowledge base focused on SQL problem-solving, database technologies, and data engineering.
 
-The focus is not just on writing SQL queries, but also on understanding
-query execution, database behaviour, performance optimization and
-engineering best practices.
+The primary objective is to build a structured collection of practical SQL examples, interview problems, database concepts, and real-world technical learning resources.
 
----
+Currently, the repository focuses on detailed LeetCode SQL solutions. Additional technical sections will be added progressively.
 
-## Table of Contents
+## Current Repository Content
 
-- [What You Will Find Here](#what-you-will-find-here)
-- [LeetCode SQL Solutions](#leetcode-sql-solutions)
-- [Advanced SQL Topics](#advanced-sql-topics)
-- [Oracle Database](#oracle-database)
-- [Snowflake](#snowflake)
-- [dbt](#dbt)
-- [Cloud Data Warehousing](#cloud-data-warehousing)
-- [AI Data Agents and MCP](#ai-data-agents-and-mcp)
-- [Technologies Covered](#technologies-covered)
-- [About the Author](#about-the-author)
-- [Contributions and Feedback](#contributions-and-feedback)
+**Status: Available — LeetCode SQL Solutions**
 
----
+The active section contains SQL interview problems organised by difficulty.
 
-## What You Will Find Here
+Each solution is designed to help readers understand not only the final query but also the logic behind it.
 
-| Area | Topics |
-|---|---|
-| SQL Fundamentals | SELECT, WHERE, GROUP BY, HAVING |
-| SQL Joins | INNER, LEFT, RIGHT, FULL OUTER, SELF JOIN |
-| Subqueries and CTEs | Correlated queries, WITH clause |
-| Window Functions | ROW_NUMBER, RANK, DENSE_RANK, LAG, LEAD |
-| Advanced SQL | Gaps and Islands, Running Totals, Ranking |
-| LeetCode | Easy, Medium and Hard SQL solutions |
-| Oracle Database | SQL, PL/SQL, execution plans and optimization |
-| Snowflake | Architecture, SQL, data loading and performance |
-| dbt | Models, tests, incremental processing and debugging |
-| Cloud Data Warehousing | Modern cloud data platform concepts |
-| AI Data Agents | Database agents and AI-powered data interaction |
-| MCP | Model Context Protocol and MCP server development |
+Topics covered in the current solutions include:
 
----
-
-## LeetCode SQL Solutions
-
-A growing collection of SQL solutions for database-related
-programming challenges.
-
-Each solution aims to include:
-
-- Original problem reference
-- Difficulty level
-- SQL solution
-- Explanation of the approach
-- SQL concepts involved
-- Alternative approaches where useful
-- Performance considerations
-
-Solutions are organized by difficulty:
-
-- Easy
-- Medium
-- Hard
-
-Original explanations and implementation approaches are provided
-with links to the corresponding LeetCode problems.
-
----
-
-## Advanced SQL Topics
-
-Practical SQL problem-solving covering:
-
-- Complex joins and subqueries
+- SELECT and WHERE
+- GROUP BY and HAVING
+- Aggregate functions
+- INNER JOIN and LEFT JOIN
+- SELF JOIN
+- Subqueries and correlated subqueries
+- EXISTS and NOT EXISTS
+- CASE expressions
 - Common Table Expressions (CTEs)
-- Analytical and window functions
-- Running totals and moving averages
-- Top-N queries
-- Gaps and Islands problems
-- Consecutive records
-- Duplicate identification and removal
-- Date-based analytics
-- SQL query optimization
+- Window functions
+- RANK, ROW_NUMBER and LEAD/LAG
+- Date-based filtering
+- Data transformation and analytical queries
+
+**Browse current solutions:**
+
+- [Easy SQL Problems](06-LeetCode/Easy/)
+- [Medium SQL Problems](06-LeetCode/Medium/)
+- [Hard SQL Problems](06-LeetCode/Hard/)
+
+## How SQL Problems Are Documented
+
+Each LeetCode solution aims to provide:
+
+1. Problem understanding.
+2. Table structure.
+3. Sample data.
+4. Expected output.
+5. Explanation of the SQL logic.
+6. Recommended SQL solution.
+7. Step-by-step query execution.
+8. Alternative SQL approaches.
+9. Common mistakes.
+10. SQL concepts learned.
+11. Practical data engineering examples.
+12. Additional practice questions.
+
+The goal is to make each solution useful for both SQL beginners and experienced professionals preparing for technical interviews.
 
 ---
 
-## Oracle Database
+## Future Learning Areas
 
-Oracle database concepts and practical examples covering:
+The following sections represent the planned expansion of this repository. Content will be added progressively as each topic is developed.
 
-- Oracle SQL and PL/SQL
-- Analytical functions
-- Query transformations
-- CTEs and inline views
+### 1. SQL Fundamentals — Planned
+
+Topics planned:
+
+- SQL introduction and database basics
+- Data types
+- SELECT, WHERE and ORDER BY
+- DISTINCT and filtering
+- NULL handling
+- SQL operators
+- Built-in functions
+- Aggregate functions
+
+### 2. Advanced SQL — Planned
+
+Topics planned:
+
+- Complex joins
+- Correlated subqueries
+- CTEs and recursive CTEs
+- Window functions
+- Analytical queries
+- Advanced aggregation
+- Query optimisation
 - Execution plans
-- Optimizer behaviour and hints
-- Indexing strategies
-- SQL performance tuning
-- AWR and execution plan analysis
-- Enterprise database architecture
 
----
+### 3. Oracle SQL and PL/SQL — Planned
 
-## Snowflake
+Topics planned:
 
-Practical Snowflake SQL and cloud data warehousing concepts.
+- Oracle SQL fundamentals
+- PL/SQL programming
+- Stored procedures and functions
+- Packages and triggers
+- Cursors and exception handling
+- BULK COLLECT and FORALL
+- Analytical SQL
+- Performance tuning
+- Indexes and partitioning
+- Oracle execution plans
 
-Topics include:
+### 4. Snowflake — Planned
+
+Topics planned:
 
 - Snowflake architecture
 - Virtual warehouses
-- Micro-partitions and pruning
-- Database, schema and table management
-- Internal and external stages
+- Databases, schemas and tables
+- Micro-partitions
+- Stages and file formats
 - COPY INTO
 - Snowpipe
 - Streams and Tasks
 - Time Travel
-- Zero-Copy Cloning
-- Semi-structured data
-- Query performance optimization
+- Zero-copy cloning
+- Query performance and optimisation
 
----
+### 5. dbt (Data Build Tool) — Planned
 
-## dbt
+Topics planned:
 
-Modern ELT development and transformation practices using dbt.
-
-Topics include:
-
-- dbt project structure
-- Sources and staging models
-- Intermediate and mart models
-- Materializations
-- Incremental models
-- Schema and data tests
+- dbt fundamentals
+- Models and materialisations
+- Sources and seeds
+- Tests and documentation
 - Snapshots
 - Macros
-- Jinja
-- Documentation and lineage
-- Git integration
-- Debugging and troubleshooting
-- dbt Cloud workflows
+- Incremental models
+- dbt project structure
+- dbt with Snowflake
 
----
+### 6. Data Engineering — Planned
 
-## Cloud Data Warehousing
+Topics planned:
 
-Exploring modern data platforms and cloud data engineering concepts.
+- Data warehouse architecture
+- Data modelling
+- ETL and ELT
+- Fact and dimension tables
+- Star and snowflake schemas
+- Slowly Changing Dimensions
+- Data pipeline design
+- Python-based data processing
+- Workflow orchestration
+- Data quality and validation
 
-Platforms and areas of interest:
+### 7. AI, MCP and Data Architecture — Planned
 
-- Snowflake
-- Google BigQuery
-- Databricks
-- Cloud Data Architecture
-- Data Integration and ELT
-- Scalable Data Processing
-- Modern Data Warehouse Design
+Topics planned:
 
----
-
-## AI Data Agents and MCP
-
-Exploring AI-powered database interaction and enterprise
-data architecture using intelligent agents.
-
-### Areas of Exploration
-
-- AI Data Agent architecture
+- AI for enterprise data systems
 - Model Context Protocol (MCP)
-- Custom MCP server development
-- Oracle Database MCP integration
-- Snowflake MCP integration
-- Database metadata discovery
-- Natural Language to SQL
-- Database tools and resources
-- AI-powered data interaction
-- Enterprise AI integration patterns
-
-### Practical Projects
-
+- MCP server development
+- Database integration with AI agents
 - Oracle AI Data Agent
-- Database metadata discovery
-- AI-assisted SQL generation
-- MCP-based database integration
+- Metadata-driven data discovery
+- Intelligent SQL generation
+- AI-assisted data analysis
+- Enterprise data architecture
 
 ---
 
-## Technologies Covered
+## Technology Focus
 
-| Category | Technologies |
+| Technology | Planned focus |
 |---|---|
-| Databases | Oracle, MySQL, Snowflake |
-| Programming | SQL, PL/SQL, Python |
-| Data Transformation | dbt |
-| Cloud Data Platforms | Snowflake, BigQuery, Databricks |
-| Backend Development | Python, FastAPI |
-| Frontend Development | React |
-| AI and Integration | AI Agents, MCP |
-| Development Tools | Git, GitHub, Docker |
-
----
+| Oracle Database | SQL, PL/SQL and performance tuning |
+| Snowflake | Cloud data warehouse and data engineering |
+| dbt | Data transformation and modelling |
+| Python | Data processing and automation |
+| Data Warehousing | Architecture and dimensional modelling |
+| MCP | Enterprise data integration |
+| AI | Database agents and intelligent data systems |
 
 ## About the Author
 
-**Brajesh Shukla | Database & Data Engineering Architect**
+**Brajesh Shukla**
 
-Technology professional with **21+ years of experience** in
-Database Architecture, Data Warehousing, Data Engineering
-and emerging AI technologies.
+Technology professional with experience in:
 
-### Areas of Expertise
-
-- Enterprise Database Architecture
+- Database Architecture
+- Data Engineering
+- Data Modelling
+- Data Warehousing
 - Oracle SQL and PL/SQL
-- Enterprise Data Warehousing
-- Data Modelling and Database Design
-- SQL Performance Tuning and Optimization
-- Snowflake and Cloud Data Warehousing
-- dbt and Modern ELT Architecture
-- Python and Data Engineering
-- AI-powered Data Agents
-- Model Context Protocol (MCP)
-- Database Intelligence and AI Integration
+- Snowflake
+- Enterprise Data Solutions
+- AI and Data Architecture
 
-### Technical Interests
+This repository represents an ongoing effort to document practical technical knowledge, solve SQL challenges, and explore modern database and data engineering technologies.
 
-- Enterprise AI Data Architecture
-- Building AI-powered Database Agents
-- MCP Server Development
-- Modern Cloud Data Platforms
-- Query Optimization and Database Internals
-- Scalable Data Engineering Solutions
+## Connect With Me
 
-I believe in learning through practical problem-solving,
-understanding database internals and exploring how modern
-data platforms can be used to build scalable enterprise solutions.
+Interested in SQL, database technologies, data engineering, Oracle, Snowflake, AI, or technical collaboration?
 
-This repository reflects my continuous exploration of
-database technologies, data engineering practices and
-AI-driven innovation.
+Feel free to connect.
+
+- **Email:** [brajesh.sh@gmail.com](mailto:brajesh.sh@gmail.com)
+- **LinkedIn:** [Brajesh Shukla](https://www.linkedin.com/in/brajesh-shukla-55045934/)
+- **GitHub:** [Brajeshshukla](https://github.com/Brajeshshukla)
+- **Repository:** [SQL Interview Mastery](https://github.com/Brajeshshukla/sql-interview-mastery)
+
+For technical discussions, suggestions, feedback, knowledge sharing, and collaboration opportunities, feel free to reach out.
+
+## Support This Repository
+
+If you find this repository useful:
+
+- Give the repository a ⭐ Star.
+- Explore the SQL solutions.
+- Share suggestions and improvements.
+- Connect for technical discussions.
 
 ---
 
-## Contributions and Feedback
+*Keep Learning. Keep Building. Keep Solving.*
 
-Suggestions, corrections and alternative SQL approaches are welcome.
-
-If you identify an issue or have a better implementation,
-feel free to open a GitHub Issue or submit a Pull Request.
-
-Let's continue exploring SQL, databases, data engineering
-and modern data architecture.
-
-**Happy Learning and Happy Coding!**
